@@ -1,4 +1,4 @@
-package com.formatconverter.yaml_service;
+package com.formatconverter.yamlservice;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

@@ -1,4 +1,4 @@
-package com.formatconverter.json_service;
+package com.formatconverter.jsonservice;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
